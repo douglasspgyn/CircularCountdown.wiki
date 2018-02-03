@@ -58,7 +58,7 @@ circularCountdown.create(3, 10, CircularCountdown.TYPE_SECOND).maxCycles(3).star
 circularCountdown.create(3, 10, CircularCountdown.TYPE_SECOND).loop(false).start()
 ```
 
-In the first one the Countdown will run three times and stop and in the second one will run just once.
+In the first one the Countdown will run three times and stop and in the second one will run just once. The loop is **enabled** as default.
 
 You can use other functions to change/check and the names are self explanatory:
 
