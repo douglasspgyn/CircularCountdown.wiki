@@ -34,7 +34,7 @@ circularCountdown.stop()
 You can add a listener too:
 ```kotlin
 circularCountdown.create(3, 10, CircularCountdown.TYPE_SECOND)
-                .listener(object : CircularListener{
+                .listener(object : CircularListener {
                     override fun onTick(progress: Int) {
 
                     }
@@ -51,7 +51,7 @@ In the listener you have ```onTick``` and ```onFinish```.
 * ```onTick``` is called everytime that your countdown advance one position and it returns the current position;
 * ```onFinish``` is called everytime that one cycle is done and returns if have a new cycle or not and the count of cycles that was runned.
 
-You can definy more rules too using ```.maxCyles()``` and ```.loop()```:
+You can definy more rules using ```.maxCyles()``` and ```.loop()```:
 ```kotlin
 circularCountdown.create(3, 10, CircularCountdown.TYPE_SECOND).maxCycles(3).start()
 
