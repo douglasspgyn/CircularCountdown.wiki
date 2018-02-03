@@ -7,7 +7,9 @@ circularCountdown.setProgressTextColor(R.color.colorPrimaryDark)
 circularCountdown.setProgressTextSize(24f)
 ```
 
-For the rest you have two types of Countdown: **Circular Countdown** and **Circular Cascade Countdown**.
+***
+
+You have two types of Countdown: **Circular Countdown** and **Circular Cascade Countdown**.
 
 ## Circular Countdown
 
