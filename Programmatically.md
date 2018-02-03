@@ -33,7 +33,7 @@ circularCountdown.stop()
 
 You can add a listener too:
 ```kotlin
-circularCountdown.create(5, 10, CircularCountdown.TYPE_SECOND)
+circularCountdown.create(3, 10, CircularCountdown.TYPE_SECOND)
                 .listener(object : CircularListener{
                     override fun onTick(progress: Int) {
 
