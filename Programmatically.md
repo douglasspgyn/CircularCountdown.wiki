@@ -67,3 +67,51 @@ circularCountdown.disableLoop()
 circularCountdown.getMaxCycles()
 circularCountdown.isRunning()
 ```
+
+## Circular Cascade Countdown
+
+Here you can create a _Cascade Countdown_ connecting two to four Countdowns.
+```kotlin
+CircularCascadeCountdown(86405000,
+                circularCountdownSeconds,
+                circularCountdownMinutes,
+                circularCountdownHours,
+                circularCountdownDays)
+                .listener(object : CascadeListener {
+                    override fun onFinish() {
+                        
+                    }
+                })
+                .start()
+```
+
+You need to call ```CircularCascadeCountdown()``` with two to five params: ```remainTime```, ```countdownSeconds```, ```countdownMinutes```, ```countdownHours``` and ```countdownDays``` and ```.start()``` to start the countdown.
+
+* ```remainTime``` is the total time (in miliseconds) that the Countdown will run;
+* ```countdownSeconds``` the countdown view referent of seconds (can be styled before);
+* ```countdownMinutes``` the countdown view referent of minutes (can be styled before);
+* ```countdownHours``` the countdown view referent of hours (can be styled before);
+* ```countdownDays``` the countdown view referent of days (can be styled before);
+
+In that case the countdown will run based on seconds.
+
+If you want to manipulate it you can attribute to a variable:
+
+```kotlin
+val circularCascadeCountdown = CircularCascadeCountdown(86405000,
+                circularCountdownSeconds,
+                circularCountdownMinutes,
+                circularCountdownHours,
+                circularCountdownDays)
+                .start()
+```
+
+You can stop the Countdown anytime you want:
+```kotlin
+circularCascadeCountdown.stop()
+```
+
+And check if is running:
+```kotlin
+circularCascadeCountdown.isRunning()
+```
